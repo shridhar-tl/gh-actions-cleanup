@@ -1,0 +1,11 @@
+{
+  "accounts": ["my-org-or-username"],
+  "repositories": ["owner/repo-one", "owner/repo-two"],
+  "retention": {
+    "mode": "lastSuccessfulRuns",
+    "count": 5,
+    "perWorkflow": false
+  },
+  "target": "runs",
+  "dryRun": true
+}

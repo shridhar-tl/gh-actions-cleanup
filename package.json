@@ -1,0 +1,21 @@
+{
+  "name": "gh-actions-cleaner",
+  "version": "1.0.0",
+  "description": "Interactive cleanup of GitHub Actions runs, logs and artifacts with retention policies",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dry": "node src/index.js --dry-run"
+  },
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@inquirer/prompts": "^10.0.1",
+    "@octokit/plugin-throttling": "^11.0.5",
+    "@octokit/rest": "^22.0.1"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
